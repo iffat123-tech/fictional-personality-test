@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>The Character Test</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="#" class="logo">the character test.</a>
+      <span class="header-note">A PERSONALITY EXPERIMENT</span>
+    </header>
+
+    <main class="main-container">
+      <!-- WELCOME SCREEN -->
+
+      <section id="welcome-screen" class="screen">
+        <p class="eyebrow">A LITTLE SELF-DISCOVERY</p>
+
+        <h1>Which fictional character are you?</h1>
+
+        <p class="intro">
+          A collection of questions, a little personality analysis, and one
+          fictional character who resembles you the most.
+        </p>
+
+        <button id="start-btn" class="primary-btn">
+          Discover your character →
+        </button>
+
+        <p class="small-note">12 QUESTIONS · 5 CHARACTERS · 1 RESULT</p>
+      </section>
+
+      <!-- QUIZ SCREEN -->
+
+      <section id="quiz-screen" class="screen hidden">
+        <div class="quiz-top">
+          <span id="question-number">QUESTION 01 / 12</span>
+
+          <span id="progress-percentage">0%</span>
+        </div>
+
+        <div class="progress-track">
+          <div id="progress-bar"></div>
+        </div>
+
+        <div class="question-area">
+          <p class="eyebrow">GET TO KNOW YOURSELF</p>
+
+          <h2 id="question-text">Your question will appear here.</h2>
+
+          <div id="answer-options" class="answer-options">
+            <!-- JavaScript generates the answer buttons here -->
+          </div>
+        </div>
+
+        <div class="quiz-navigation">
+          <button id="back-btn" class="back-btn">← Previous</button>
+
+          <span class="navigation-note"> CHOOSE ONE ANSWER </span>
+        </div>
+      </section>
+
+      <section id="loading-screen" class="screen hidden">
+        <p class="eyebrow">THE RESULTS ARE IN PROGRESS</p>
+
+        <h2>Getting to know your personality...</h2>
+
+        <p class="intro">
+          Comparing your answers with our fictional characters.
+        </p>
+
+        <div class="loading-track">
+          <div class="loading-bar"></div>
+        </div>
+      </section>
+
+      <section id="result-screen" class="screen hidden">
+        <p class="eyebrow">YOUR FICTIONAL COUNTERPART</p>
+
+        <h1 id="character-name"></h1>
+
+        <p id="character-book" class="character-book"></p>
+
+        <div class="result-divider"></div>
+
+        <h2 id="character-title"></h2>
+
+        <p id="character-description" class="result-description"></p>
+
+        <h3>YOUR DEFINING TRAITS</h3>
+
+        <div id="character-traits" class="traits-container"></div>
+
+        <p id="character-explanation" class="result-explanation"></p>
+
+        <button id="restart-btn" class="primary-btn">
+          Take the test again →
+        </button>
+
+        <p class="small-note">A FICTIONAL PERSONALITY MATCH · JUST FOR FUN</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>THE CHARACTER TEST</span>
+
+      <span>Made with curiosity.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
